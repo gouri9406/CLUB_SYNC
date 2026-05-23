@@ -1,0 +1,26 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SHADOW -->
+    <item
+        android:left="3dp"
+        android:top="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF000000"/> <!-- softer shadow -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <!-- MAIN BUTTON (INSET to reveal shadow) -->
+    <item
+        android:right="3dp"
+        android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/yellow_main"/>
+            <stroke
+                android:width="2dp"
+                android:color="#000000"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</layer-list>

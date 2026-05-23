@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- PRESSED -->
+    <item android:state_pressed="true"
+        android:drawable="@drawable/signin_btn_pressed"/>
+
+    <!-- DEFAULT -->
+    <item android:drawable="@drawable/signin_bg_yellow"/>
+</selector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml -->
+<resources>
+
+    <!-- Core -->
+    <color name="background">#FFFFFF</color>
+    <color name="foreground">#111111</color>
+
+    <!-- Brand -->
+    <color name="primary">#030213</color>
+    <color name="primary_foreground">#FFFFFF</color>
+
+    <!-- UI -->
+    <color name="muted">#ECECF0</color>
+    <color name="muted_foreground">#99A1AF</color>
+
+    <color name="border">#1A000000</color>
+    <color name="navigation_color_grey">#70000000</color>
+
+    <!-- Inputs -->
+    <color name="input_background">#F3F3F5</color>
+
+    <!-- Custom (from your UI) -->
+    <color name="yellow_main">#FFE135</color>
+    <color name="stat_red">#FF6B6B</color>
+    <color name="stat_blue">#7DD3FC</color>
+    <color name="stat_green">#C8FA4D</color>
+    <color name="stat_dark_green">#6EE7B7</color>
+    <color name="stat_purple">#C4B5FD</color>
+    <color name="stat_pink">#F9A8D4</color>
+    <color name="yellow_tint">#FEFCE8</color>
+    <color name="stat_orange">#FFB366</color>
+    <color name="stat_cream">#FFFDF0</color>
+    <color name="stat_grey">#DDDDDD</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>

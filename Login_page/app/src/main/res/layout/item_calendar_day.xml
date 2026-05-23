@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="74dp"
+    android:layout_margin="1dp"
+    android:orientation="vertical"
+    android:padding="4dp"
+    android:background="@drawable/calendar_day_bg">
+
+    <!-- Day Number -->
+    <TextView
+        android:id="@+id/dayText"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:gravity="center"
+        android:text="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#111111"/>
+
+    <!-- Tag -->
+    <TextView
+        android:id="@+id/dayTag"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Venue"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:padding="3dp"
+        android:visibility="gone"
+        android:fontFamily="@font/space_grotesk"/>
+
+</LinearLayout>

@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bottom_sheet_background"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="30dp">
+
+        <!-- DRAG HANDLE -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="#CCCCCC"/>
+
+        <!-- TITLE ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:text="✨ Create New Event"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+
+            <ImageView
+                android:id="@+id/btnClose"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_more_close"/>
+        </LinearLayout>
+
+        <!-- IMAGE UPLOAD AREA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:text="EVENT IMAGE"
+            android:textSize="11sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Clickable upload box -->
+        <LinearLayout
+            android:id="@+id/uploadImageArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/stat_bg_white"
+            android:layout_marginBottom="14dp"
+            android:padding="8dp">
+
+            <!-- Preview image — hidden until selected -->
+            <ImageView
+                android:id="@+id/eventImagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:scaleType="centerCrop"
+                android:visibility="gone"/>
+
+            <!-- Upload label -->
+            <TextView
+                android:id="@+id/uploadImageLabel"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:gravity="center"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:text="📷 Tap to choose image from gallery"
+                android:textSize="14sp"
+                android:textColor="#888888"/>
+        </LinearLayout>
+
+        <!-- EVENT NAME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:text="EVENT NAME *"
+            android:textSize="11sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/inputEventName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/stat_bg_dark_green"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:hint="e.g. Spring Hackathon 2026"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="text"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- DESCRIPTION -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:text="DESCRIPTION"
+            android:textSize="11sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/inputDescription"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/stat_bg_green"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="12dp"
+            android:hint="Describe your event..."
+            android:fontFamily="@font/space_grotesk_bold"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- DATE + LOCATION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:text="DATE"
+                    android:textSize="11sp"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/inputDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                        android:background="@drawable/stat_bg_pink"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:hint="Apr 15, 2026"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textSize="13sp"
+                    android:textColor="@color/black"
+                    android:inputType="text"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:text="LOCATION"
+                    android:textSize="11sp"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="6dp"/>
+
+                <EditText
+                    android:id="@+id/inputLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/stat_bg_blue"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:hint="Main Hall"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textSize="13sp"
+                    android:textColor="@color/black"
+                    android:inputType="text"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ORGANIZING CLUB -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:text="ORGANIZING CLUB"
+            android:textSize="11sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="6dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerClub"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/stat_bg_yellow"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- TEAMS INVOLVED -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:text="TEAMS INVOLVED"
+            android:textSize="11sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- CHIPS ROW 1 -->
+        <LinearLayout
+            android:layout_width="381dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:orientation="horizontal"
+            android:paddingVertical="4dp">
+
+            <TextView
+                android:id="@+id/chipDesign"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/chip_unselected"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="Design"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/chipLogistics"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/chip_unselected"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="Logistics"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/chipMarketing"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/chip_unselected"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="Marketing"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/chipFinance"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_unselected"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:gravity="center"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="Finance"
+                android:textColor="@color/black"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- CHIPS ROW 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="4dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/chipSound"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_unselected"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:gravity="center"
+                android:text="Sound"
+                android:textSize="13sp"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/chipOrganizing"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_unselected"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:gravity="center"
+                android:text="Organizing"
+                android:textSize="13sp"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/chipCuration"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_unselected"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:gravity="center"
+                android:text="Curation"
+                android:textSize="13sp"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- CHIPS ROW 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="4dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/chipSponsorship"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:background="@drawable/chip_unselected"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:gravity="center"
+                android:text="Sponsorship"
+                android:textSize="13sp"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+        <!-- CREATE BUTTON -->
+        <LinearLayout
+            android:id="@+id/btnCreateSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/stat_bg_orange"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:text="＋  Create Event"
+                android:textSize="16sp"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

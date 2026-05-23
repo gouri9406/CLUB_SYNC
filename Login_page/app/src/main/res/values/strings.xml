@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Login_page</string>
+    <string name="default_web_client_id">YOUR_CLIENT_ID</string>
+    <string-array name="club_roles">
+        <item>Select a role...</item>
+        <item>Member</item>
+        <item>Volunteer</item>
+        <item>Design Team</item>
+        <item>Logistics Team</item>
+        <item>Marketing Team</item>
+        <item>Finance Team</item>
+        <item>Team Lead</item>
+        <item>Vice President</item>
+        <item>President</item>
+        <item>Advisor</item>
+    </string-array>
+</resources>
